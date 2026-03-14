@@ -1,102 +1,164 @@
-import Image, { type ImageProps } from "next/image";
-import { Button } from "@repo/ui/button";
-import styles from "./page.module.css";
-
-type Props = Omit<ImageProps, "src"> & {
-  srcLight: string;
-  srcDark: string;
-};
-
-const ThemeImage = (props: Props) => {
-  const { srcLight, srcDark, ...rest } = props;
-
-  return (
-    <>
-      <Image {...rest} src={srcLight} className="imgLight" />
-      <Image {...rest} src={srcDark} className="imgDark" />
-    </>
-  );
-};
-
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <ThemeImage
-          className={styles.logo}
-          srcLight="turborepo-dark.svg"
-          srcDark="turborepo-light.svg"
-          alt="Turborepo logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol>
-          <li>
-            Get started by editing <code>apps/docs/app/page.tsx</code>
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <>
+      <h1>Hotel Booking</h1>
+      <p className="subtitle">
+        A full-stack hotel search &amp; booking prototype built with Next.js,
+        TypeScript, and Tailwind CSS in a Turborepo monorepo.
+      </p>
 
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new/clone?demo-description=Learn+to+implement+a+monorepo+with+a+two+Next.js+sites+that+has+installed+three+local+packages.&demo-image=%2F%2Fimages.ctfassets.net%2Fe5382hct74si%2F4K8ZISWAzJ8X1504ca0zmC%2F0b21a1c6246add355e55816278ef54bc%2FBasic.png&demo-title=Monorepo+with+Turborepo&demo-url=https%3A%2F%2Fexamples-basic-web.vercel.sh%2F&from=templates&project-name=Monorepo+with+Turborepo&repository-name=monorepo-turborepo&repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fturborepo%2Ftree%2Fmain%2Fexamples%2Fbasic&root-directory=apps%2Fdocs&skippable-integrations=1&teamSlug=vercel&utm_source=create-turbo"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            href="https://turborepo.dev/docs?utm_source"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.secondary}
-          >
-            Read our docs
-          </a>
-        </div>
-        <Button appName="docs" className={styles.secondary}>
-          Open alert
-        </Button>
-      </main>
-      <footer className={styles.footer}>
-        <a
-          href="https://vercel.com/templates?search=turborepo&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
+      <div className="card-grid">
+        <a href="/architecture" className="card">
+          <span className="icon">🏗️</span>
+          <h3>Architecture</h3>
+          <p>Monorepo structure, packages, and how everything fits together.</p>
         </a>
-        <a
-          href="https://turborepo.dev?utm_source=create-turbo"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to turborepo.dev →
+        <a href="/api" className="card">
+          <span className="icon">⚡</span>
+          <h3>API Reference</h3>
+          <p>REST endpoints for searching, filtering, and querying hotels.</p>
         </a>
-      </footer>
-    </div>
+        <a href="/components" className="card">
+          <span className="icon">🧩</span>
+          <h3>Components</h3>
+          <p>Shared UI components in the @repo/ui package.</p>
+        </a>
+        <a href="/ai-concierge" className="card">
+          <span className="icon">🤖</span>
+          <h3>AI Concierge</h3>
+          <p>RAG-based chat system that answers hotel questions.</p>
+        </a>
+        <a href="/deployment" className="card">
+          <span className="icon">🚀</span>
+          <h3>Deployment</h3>
+          <p>Deploy to Vercel or Docker/Cloud Run.</p>
+        </a>
+      </div>
+
+      <h2>Quick Start</h2>
+
+      <h3>Prerequisites</h3>
+      <ul>
+        <li>
+          Node.js <code>&gt;=18</code>
+        </li>
+        <li>
+          pnpm <code>9.x</code>
+        </li>
+      </ul>
+
+      <h3>Install &amp; Run</h3>
+      <pre>
+        <code>
+          {`# Clone the repo
+git clone <repo-url>
+cd hotel-bookin
+
+# Install dependencies
+pnpm install
+
+# Start development server
+pnpm run dev
+
+# Or run just the web app
+pnpm run dev --filter=web`}
+        </code>
+      </pre>
+
+      <p>
+        The app runs at <code>http://localhost:3001</code>.
+      </p>
+
+      <h2>Tech Stack</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Technology</th>
+            <th>Version</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Next.js</td>
+            <td>16.1.6</td>
+            <td>React framework (App Router)</td>
+          </tr>
+          <tr>
+            <td>React</td>
+            <td>19.2.3</td>
+            <td>UI library</td>
+          </tr>
+          <tr>
+            <td>TypeScript</td>
+            <td>5.9.2</td>
+            <td>Type safety</td>
+          </tr>
+          <tr>
+            <td>Tailwind CSS</td>
+            <td>v4</td>
+            <td>Utility-first styling</td>
+          </tr>
+          <tr>
+            <td>Turborepo</td>
+            <td>2.8.17</td>
+            <td>Monorepo build system</td>
+          </tr>
+          <tr>
+            <td>pnpm</td>
+            <td>9.0.0</td>
+            <td>Package manager</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Core Screens</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Screen</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <code>/</code>
+            </td>
+            <td>Search</td>
+            <td>
+              Destination dropdown, check-in/out dates, guests. Submits to
+              /results.
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <code>/results</code>
+            </td>
+            <td>Results</td>
+            <td>
+              Filtered hotel cards with sort by price/rating. Links to detail.
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <code>/hotel/[id]</code>
+            </td>
+            <td>Booking</td>
+            <td>
+              Hotel details, price summary, booking form with confirmation.
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <code>/chat</code>
+            </td>
+            <td>AI Concierge</td>
+            <td>Chat interface to ask questions about hotels.</td>
+          </tr>
+        </tbody>
+      </table>
+    </>
   );
 }
