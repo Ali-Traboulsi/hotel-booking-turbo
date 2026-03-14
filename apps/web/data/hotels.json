@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "name": "Grand Palace Hotel",
+    "city": "Paris",
+    "rating": 4.8,
+    "price": 250,
+    "image": "https://picsum.photos/seed/hotel1/800/600",
+    "description": "A luxurious hotel in the heart of Paris with stunning views of the Eiffel Tower. Features elegant rooms, a world-class spa, and fine dining."
+  },
+  {
+    "id": 2,
+    "name": "Ocean Breeze Resort",
+    "city": "Maldives",
+    "rating": 4.9,
+    "price": 450,
+    "image": "https://picsum.photos/seed/hotel2/800/600",
+    "description": "An exclusive overwater resort with crystal-clear lagoons, private villas, and pristine white sandy beaches."
+  },
+  {
+    "id": 3,
+    "name": "Mountain View Lodge",
+    "city": "Zurich",
+    "rating": 4.5,
+    "price": 180,
+    "image": "https://picsum.photos/seed/hotel3/800/600",
+    "description": "A cozy alpine lodge nestled in the Swiss mountains with panoramic views, ski-in/ski-out access, and a warm fireplace lounge."
+  },
+  {
+    "id": 4,
+    "name": "The Urban Loft",
+    "city": "New York",
+    "rating": 4.3,
+    "price": 320,
+    "image": "https://picsum.photos/seed/hotel4/800/600",
+    "description": "A modern boutique hotel in Manhattan with sleek design, rooftop bar, and easy access to Times Square and Central Park."
+  },
+  {
+    "id": 5,
+    "name": "Sakura Inn",
+    "city": "Tokyo",
+    "rating": 4.6,
+    "price": 150,
+    "image": "https://picsum.photos/seed/hotel5/800/600",
+    "description": "A traditional Japanese inn blending modern comfort with authentic hospitality. Features tatami rooms and an onsen bath."
+  },
+  {
+    "id": 6,
+    "name": "Sunset Bay Hotel",
+    "city": "Barcelona",
+    "rating": 4.4,
+    "price": 200,
+    "image": "https://picsum.photos/seed/hotel6/800/600",
+    "description": "A beachfront hotel on the Mediterranean coast with vibrant nightlife, tapas restaurants, and easy access to La Rambla."
+  },
+  {
+    "id": 7,
+    "name": "Royal Heritage Hotel",
+    "city": "London",
+    "rating": 4.7,
+    "price": 280,
+    "image": "https://picsum.photos/seed/hotel7/800/600",
+    "description": "A classic British hotel near Buckingham Palace with afternoon tea service, elegant suites, and a private garden."
+  },
+  {
+    "id": 8,
+    "name": "Tropical Paradise Resort",
+    "city": "Bali",
+    "rating": 4.8,
+    "price": 190,
+    "image": "https://picsum.photos/seed/hotel8/800/600",
+    "description": "A serene resort surrounded by rice terraces and lush jungle. Features infinity pools, yoga retreats, and Balinese spa treatments."
+  },
+  {
+    "id": 9,
+    "name": "Desert Oasis Hotel",
+    "city": "Dubai",
+    "rating": 4.9,
+    "price": 500,
+    "image": "https://picsum.photos/seed/hotel9/800/600",
+    "description": "An ultra-luxury hotel with gold-plated interiors, private beach, helicopter transfers, and Michelin-star restaurants."
+  },
+  {
+    "id": 10,
+    "name": "Riverside Boutique",
+    "city": "Amsterdam",
+    "rating": 4.2,
+    "price": 160,
+    "image": "https://picsum.photos/seed/hotel10/800/600",
+    "description": "A charming canal-side hotel in a converted 17th-century warehouse with exposed brick walls and Dutch modern design."
+  },
+  {
+    "id": 11,
+    "name": "Skyline Tower Hotel",
+    "city": "Singapore",
+    "rating": 4.6,
+    "price": 350,
+    "image": "https://picsum.photos/seed/hotel11/800/600",
+    "description": "A towering hotel with an iconic rooftop infinity pool overlooking the city skyline and Marina Bay Sands."
+  },
+  {
+    "id": 12,
+    "name": "Hacienda Del Sol",
+    "city": "Cancun",
+    "rating": 4.5,
+    "price": 220,
+    "image": "https://picsum.photos/seed/hotel12/800/600",
+    "description": "An all-inclusive beachfront resort with turquoise waters, water sports, and vibrant Mexican cuisine and culture."
+  },
+  {
+    "id": 13,
+    "name": "Northern Lights Inn",
+    "city": "Reykjavik",
+    "rating": 4.7,
+    "price": 270,
+    "image": "https://picsum.photos/seed/hotel13/800/600",
+    "description": "A unique glass-roofed hotel where you can watch the aurora borealis from your bed. Features geothermal hot tubs."
+  },
+  {
+    "id": 14,
+    "name": "Colosseum View Hotel",
+    "city": "Rome",
+    "rating": 4.4,
+    "price": 210,
+    "image": "https://picsum.photos/seed/hotel14/800/600",
+    "description": "A charming hotel with a rooftop terrace offering breathtaking views of the Colosseum. Authentic Italian breakfast included."
+  },
+  {
+    "id": 15,
+    "name": "Harbor Lights Hotel",
+    "city": "Sydney",
+    "rating": 4.5,
+    "price": 290,
+    "image": "https://picsum.photos/seed/hotel15/800/600",
+    "description": "A waterfront hotel with views of the Sydney Opera House and Harbour Bridge. Walking distance to Darling Harbour."
+  },
+  {
+    "id": 16,
+    "name": "Maple Leaf Lodge",
+    "city": "Toronto",
+    "rating": 4.1,
+    "price": 140,
+    "image": "https://picsum.photos/seed/hotel16/800/600",
+    "description": "A comfortable downtown hotel near the CN Tower with modern rooms, a fitness center, and diverse dining options."
+  },
+  {
+    "id": 17,
+    "name": "Blue Lagoon Resort",
+    "city": "Santorini",
+    "rating": 4.9,
+    "price": 380,
+    "image": "https://picsum.photos/seed/hotel17/800/600",
+    "description": "A stunning cliffside resort with whitewashed walls, infinity pools, and dramatic sunset views over the Aegean Sea."
+  },
+  {
+    "id": 18,
+    "name": "Safari Lodge",
+    "city": "Cape Town",
+    "rating": 4.6,
+    "price": 310,
+    "image": "https://picsum.photos/seed/hotel18/800/600",
+    "description": "A luxury safari lodge at the foot of Table Mountain with game drives, wine tastings, and panoramic ocean views."
+  },
+  {
+    "id": 19,
+    "name": "Jade Garden Hotel",
+    "city": "Hong Kong",
+    "rating": 4.3,
+    "price": 230,
+    "image": "https://picsum.photos/seed/hotel19/800/600",
+    "description": "A sleek hotel in Kowloon with harbor views, dim sum restaurants, and easy access to Victoria Peak and Temple Street."
+  },
+  {
+    "id": 20,
+    "name": "Fjord View Hotel",
+    "city": "Oslo",
+    "rating": 4.4,
+    "price": 240,
+    "image": "https://picsum.photos/seed/hotel20/800/600",
+    "description": "A Scandinavian-design hotel overlooking the Oslo Fjord with minimalist rooms, organic dining, and a sauna."
+  },
+  {
+    "id": 21,
+    "name": "Casa Del Mar",
+    "city": "Lisbon",
+    "rating": 4.5,
+    "price": 170,
+    "image": "https://picsum.photos/seed/hotel21/800/600",
+    "description": "A beautiful hotel in the Alfama district with azulejo tiles, a courtyard garden, and views of the Tagus River."
+  },
+  {
+    "id": 22,
+    "name": "Bamboo Garden Resort",
+    "city": "Bangkok",
+    "rating": 4.2,
+    "price": 100,
+    "image": "https://picsum.photos/seed/hotel22/800/600",
+    "description": "An affordable tropical resort with lush gardens, a riverside pool, and proximity to the Grand Palace and street markets."
+  },
+  {
+    "id": 23,
+    "name": "Alpine Star Hotel",
+    "city": "Vienna",
+    "rating": 4.6,
+    "price": 195,
+    "image": "https://picsum.photos/seed/hotel23/800/600",
+    "description": "An elegant hotel near the Vienna State Opera with classical music evenings, Viennese café, and baroque architecture."
+  },
+  {
+    "id": 24,
+    "name": "Coral Reef Resort",
+    "city": "Fiji",
+    "rating": 4.8,
+    "price": 420,
+    "image": "https://picsum.photos/seed/hotel24/800/600",
+    "description": "A secluded island resort with world-class diving, private bungalows over turquoise waters, and fresh seafood dining."
+  },
+  {
+    "id": 25,
+    "name": "Old Town Suites",
+    "city": "Prague",
+    "rating": 4.3,
+    "price": 130,
+    "image": "https://picsum.photos/seed/hotel25/800/600",
+    "description": "A boutique hotel in Prague's historic Old Town Square with Gothic architecture, craft beer bars, and walking tours."
+  }
+]
