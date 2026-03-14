@@ -1,9 +1,9 @@
 "use client";
 
-import BookingForm from "@/components/BookingForm";
-import RatingStars from "@/components/RatingStars";
 import hotelsData from "@/data/hotels.json";
-import { Hotel } from "@/types/hotel";
+import type { Hotel } from "@repo/types";
+import BookingForm from "@repo/ui/components/BookingForm";
+import RatingStars from "@repo/ui/components/RatingStars";
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";

@@ -1,6 +1,11 @@
-import SearchForm from "@/components/SearchForm";
+import hotelsData from "@/data/hotels.json";
+import type { Hotel } from "@repo/types";
+import SearchForm from "@repo/ui/components/SearchForm";
 
 export default function HomePage() {
+  const hotels: Hotel[] = hotelsData;
+  const cities = Array.from(new Set(hotels.map((h) => h.city))).sort();
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-16">
       <div className="text-center mb-12">
@@ -11,7 +16,7 @@ export default function HomePage() {
           Search from hundreds of hotels worldwide. Best prices guaranteed.
         </p>
       </div>
-      <SearchForm />
+      <SearchForm cities={cities} />
     </div>
   );
 }

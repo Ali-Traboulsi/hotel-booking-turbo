@@ -1,8 +1,8 @@
 "use client";
 
-import HotelCard from "@/components/HotelCard";
 import hotelsData from "@/data/hotels.json";
-import { Hotel } from "@/types/hotel";
+import type { Hotel } from "@repo/types";
+import HotelCard from "@repo/ui/components/HotelCard";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useMemo, useState } from "react";
 
